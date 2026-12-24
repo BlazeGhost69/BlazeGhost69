@@ -1,16 +1,23 @@
-## Hi there 👋
+# Sup, I'm BlazeGhost69 🎯
 
-<!--
-**BlazeGhost69/BlazeGhost69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software architect · Python & FastAPI
 
-Here are some ideas to get you started:
+> Hi there. Indie hacker, PHP enjoyer. Into tea. Conversational Thai. ✨ 💻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Native Estonian, learning Thai
+- open source
+- web performance
+- Kotlin
+- C & Linux
+- Python & pandas
+- SQL
+- Haskell
+- 🎯 Interested in open source and web performance
+- 🔭 Currently building a notes app
+- 🌱 Learning Finnish and Serbian
+- 💬 Ask me about CLI design
+- Never far from writing
+- Collecting hobbies faster than time
+- ⚡ I once fixed a bug by deleting code.
+- 📚 Learning OCaml and Kotlin
+- 🔨 Building a side project that keeps growing
